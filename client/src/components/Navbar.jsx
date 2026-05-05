@@ -13,13 +13,13 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="bg-slate-800 border-b border-slate-700 px-6 py-3 flex items-center justify-between sticky top-0 z-50">
+    <nav className="bg-[#1a1a1a] border-b border-[#333] px-6 py-3 flex items-center justify-between sticky top-0 z-50">
       <Link to={user ? '/dashboard' : '/login'} className="flex items-center gap-2 group">
-        <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center group-hover:bg-indigo-500 transition-colors">
+        <div className="w-8 h-8 bg-orange-600 rounded-lg flex items-center justify-center group-hover:bg-orange-500 transition-colors">
           <Code2 size={18} className="text-white" />
         </div>
         <span className="text-white font-bold text-xl tracking-tight">
-          Code<span className="text-indigo-400">Arena</span>
+          Code<span className="text-orange-400">Arena</span>
         </span>
       </Link>
 

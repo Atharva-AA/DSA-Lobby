@@ -129,7 +129,7 @@ const Room = () => {
     return (
       <div className="flex items-center justify-center min-h-[calc(100vh-57px)]">
         <div className="flex flex-col items-center gap-3">
-          <Loader2 size={28} className="animate-spin text-indigo-400" />
+          <Loader2 size={28} className="animate-spin text-orange-400" />
           <span className="text-slate-400 text-sm">Loading room...</span>
         </div>
       </div>
@@ -144,7 +144,7 @@ const Room = () => {
           <p className="text-red-300 font-medium">{error}</p>
           <button
             onClick={() => navigate('/dashboard')}
-            className="text-indigo-400 hover:text-indigo-300 text-sm underline"
+            className="text-orange-400 hover:text-orange-300 text-sm underline"
           >
             Back to Dashboard
           </button>
@@ -230,7 +230,7 @@ const Room = () => {
       </div>
 
       {isHost && (
-        <div className="bg-indigo-900/20 border border-indigo-700/40 rounded-2xl p-6">
+        <div className="bg-orange-900/20 border border-orange-700/40 rounded-2xl p-6">
           <div className="flex items-start gap-3 mb-4">
             <Crown size={18} className="text-yellow-400 mt-0.5 shrink-0" />
             <div>
@@ -246,7 +246,7 @@ const Room = () => {
           <button
             onClick={handleStartMatch}
             disabled={starting || (room?.players?.length ?? 0) < 1}
-            className="w-full bg-indigo-600 hover:bg-indigo-500 disabled:bg-slate-600 disabled:cursor-not-allowed text-white font-semibold py-3 rounded-xl transition-colors flex items-center justify-center gap-2"
+            className="w-full bg-orange-600 hover:bg-orange-500 disabled:bg-slate-600 disabled:cursor-not-allowed text-white font-semibold py-3 rounded-xl transition-colors flex items-center justify-center gap-2"
           >
             {starting ? (
               <>

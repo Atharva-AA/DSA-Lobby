@@ -16,14 +16,14 @@ const PlayerList = ({ players = [], hostId, currentUserId, showStatus = false })
             key={player.userId}
             className={`flex items-center justify-between px-4 py-3 rounded-lg border transition-colors ${
               isCurrentUser
-                ? 'bg-indigo-900/30 border-indigo-700/50'
+                ? 'bg-orange-900/30 border-orange-700/50'
                 : 'bg-slate-700/40 border-slate-700/50'
             }`}
           >
             <div className="flex items-center gap-3">
               <div
                 className={`w-8 h-8 rounded-full flex items-center justify-center text-sm font-medium ${
-                  isCurrentUser ? 'bg-indigo-600' : 'bg-slate-600'
+                  isCurrentUser ? 'bg-orange-600' : 'bg-slate-600'
                 }`}
               >
                 <User size={14} className="text-white" />
@@ -32,7 +32,7 @@ const PlayerList = ({ players = [], hostId, currentUserId, showStatus = false })
                 <span className="text-white text-sm font-medium">
                   {player.username}
                   {isCurrentUser && (
-                    <span className="ml-1.5 text-xs text-indigo-400">(you)</span>
+                    <span className="ml-1.5 text-xs text-orange-400">(you)</span>
                   )}
                 </span>
               </div>

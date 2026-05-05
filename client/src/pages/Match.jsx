@@ -224,7 +224,7 @@ const Match = () => {
     return (
       <div className="flex items-center justify-center min-h-[calc(100vh-57px)]">
         <div className="flex flex-col items-center gap-3">
-          <Loader2 size={28} className="animate-spin text-indigo-400" />
+          <Loader2 size={28} className="animate-spin text-orange-400" />
           <span className="text-slate-400 text-sm">Loading match...</span>
         </div>
       </div>
@@ -233,10 +233,10 @@ const Match = () => {
 
   return (
     <div
-      className="flex flex-col bg-slate-900"
+      className="flex flex-col bg-[#212121]"
       style={{ height: 'calc(100vh - 57px)' }}
     >
-      <div className="bg-slate-800 border-b border-slate-700 px-5 py-2.5 flex items-center justify-between shrink-0">
+      <div className="bg-[#1a1a1a] border-b border-[#333] px-5 py-2.5 flex items-center justify-between shrink-0">
         <div className="flex items-center gap-3">
           <h1 className="text-white font-bold text-base truncate max-w-xs">
             {problem.title}
@@ -277,12 +277,12 @@ const Match = () => {
       </div>
 
       <div className="flex flex-1 overflow-hidden">
-        <div className="w-[30%] min-w-[260px] border-r border-slate-700 overflow-y-auto p-5 bg-slate-900/50">
+        <div className="w-[30%] min-w-[260px] border-r border-[#333] overflow-y-auto p-5 bg-[#1a1a1a]/50">
           <h2 className="text-slate-300 font-semibold text-sm mb-3 flex items-center gap-2">
-            <ChevronRight size={14} className="text-indigo-400" />
+            <ChevronRight size={14} className="text-orange-400" />
             Problem Description
           </h2>
-          <div className="text-slate-300 text-sm leading-relaxed whitespace-pre-wrap font-mono bg-slate-800/40 rounded-xl p-4 border border-slate-700/50">
+          <div className="text-slate-300 text-sm leading-relaxed whitespace-pre-wrap font-mono bg-[#1a1a1a]/40 rounded-xl p-4 border border-[#333]/50">
             {problem.description}
           </div>
           {problem.input && (
@@ -290,7 +290,7 @@ const Match = () => {
               <p className="text-slate-500 text-xs uppercase tracking-wider mb-1.5">
                 Sample Input
               </p>
-              <pre className="bg-slate-800 rounded-lg px-3 py-2 text-slate-300 text-xs font-mono border border-slate-700 overflow-x-auto">
+              <pre className="bg-[#1a1a1a] rounded-lg px-3 py-2 text-slate-300 text-xs font-mono border border-[#333] overflow-x-auto">
                 {problem.input}
               </pre>
             </div>
@@ -300,7 +300,7 @@ const Match = () => {
               <p className="text-slate-500 text-xs uppercase tracking-wider mb-1.5">
                 Expected Output
               </p>
-              <pre className="bg-slate-800 rounded-lg px-3 py-2 text-slate-300 text-xs font-mono border border-slate-700 overflow-x-auto">
+              <pre className="bg-[#1a1a1a] rounded-lg px-3 py-2 text-slate-300 text-xs font-mono border border-[#333] overflow-x-auto">
                 {problem.expectedOutput}
               </pre>
             </div>
@@ -308,13 +308,13 @@ const Match = () => {
         </div>
 
         <div className="flex-1 flex flex-col overflow-hidden">
-          <div className="bg-slate-800/80 border-b border-slate-700 px-4 py-2 flex items-center justify-between shrink-0">
+          <div className="bg-[#1a1a1a]/80 border-b border-[#333] px-4 py-2 flex items-center justify-between shrink-0">
             <div className="flex items-center gap-2">
               <select
                 value={language}
                 onChange={(e) => handleLanguageChange(e.target.value)}
                 disabled={matchEnded || hasSolvedRef.current}
-                className="bg-slate-700 text-white text-sm px-3 py-1.5 rounded-lg border border-slate-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 cursor-pointer"
+                className="bg-slate-700 text-white text-sm px-3 py-1.5 rounded-lg border border-slate-600 focus:outline-none focus:ring-2 focus:ring-orange-500 cursor-pointer"
               >
                 <option value="javascript">JavaScript</option>
                 <option value="python">Python</option>
@@ -330,7 +330,7 @@ const Match = () => {
                 hasSolvedRef.current ||
                 !code.trim()
               }
-              className="flex items-center gap-2 bg-indigo-600 hover:bg-indigo-500 disabled:bg-slate-600 disabled:cursor-not-allowed text-white px-5 py-1.5 rounded-lg text-sm font-semibold transition-colors"
+              className="flex items-center gap-2 bg-orange-600 hover:bg-orange-500 disabled:bg-slate-600 disabled:cursor-not-allowed text-white px-5 py-1.5 rounded-lg text-sm font-semibold transition-colors"
             >
               {submitting ? (
                 <>
@@ -429,7 +429,7 @@ const Match = () => {
           )}
         </div>
 
-        <div className="w-64 border-l border-slate-700 overflow-y-auto p-4 bg-slate-900/50 shrink-0">
+        <div className="w-64 border-l border-[#333] overflow-y-auto p-4 bg-[#1a1a1a]/50 shrink-0">
           <Leaderboard
             leaderboard={leaderboard}
             players={players}
@@ -441,7 +441,7 @@ const Match = () => {
             <div className="mt-6">
               <button
                 onClick={() => navigate('/dashboard')}
-                className="w-full bg-indigo-600 hover:bg-indigo-500 text-white py-2.5 rounded-xl text-sm font-semibold transition-colors"
+                className="w-full bg-orange-600 hover:bg-orange-500 text-white py-2.5 rounded-xl text-sm font-semibold transition-colors"
               >
                 Back to Dashboard
               </button>

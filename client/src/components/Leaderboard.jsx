@@ -81,7 +81,7 @@ const Leaderboard = ({
               key={entry.username}
               className={`flex items-center gap-3 px-3 py-2.5 rounded-lg border transition-all ${
                 isCurrentUser
-                  ? 'bg-indigo-900/25 border-indigo-700/40'
+                  ? 'bg-orange-900/25 border-orange-700/40'
                   : 'bg-slate-800/60 border-slate-700/40'
               }`}
             >
@@ -103,13 +103,13 @@ const Leaderboard = ({
                 <div className="flex items-center gap-1.5">
                   <span
                     className={`text-sm font-medium truncate ${
-                      isCurrentUser ? 'text-indigo-300' : 'text-slate-200'
+                      isCurrentUser ? 'text-orange-300' : 'text-slate-200'
                     }`}
                   >
                     {entry.username}
                   </span>
                   {isCurrentUser && (
-                    <span className="text-xs text-indigo-400 shrink-0">(you)</span>
+                    <span className="text-xs text-orange-400 shrink-0">(you)</span>
                   )}
                 </div>
                 {entry.solved && (

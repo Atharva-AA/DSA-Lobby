@@ -33,8 +33,8 @@ const Login = () => {
     <div className="min-h-[calc(100vh-57px)] flex items-center justify-center px-4 py-12">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <div className="inline-flex w-14 h-14 bg-indigo-600/20 border border-indigo-600/40 rounded-2xl items-center justify-center mb-4">
-            <Code2 size={28} className="text-indigo-400" />
+          <div className="inline-flex w-14 h-14 bg-orange-600/20 border border-orange-600/40 rounded-2xl items-center justify-center mb-4">
+            <Code2 size={28} className="text-orange-400" />
           </div>
           <h1 className="text-3xl font-bold text-white">Welcome back</h1>
           <p className="text-slate-400 mt-2">Sign in to join the competition</p>
@@ -65,7 +65,7 @@ const Login = () => {
                   onChange={handleChange}
                   required
                   placeholder="you@example.com"
-                  className="w-full bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-lg pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition"
+                  className="w-full bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-lg pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition"
                 />
               </div>
             </div>
@@ -86,7 +86,7 @@ const Login = () => {
                   onChange={handleChange}
                   required
                   placeholder="••••••••"
-                  className="w-full bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-lg pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition"
+                  className="w-full bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-lg pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-orange-500 focus:border-transparent transition"
                 />
               </div>
             </div>
@@ -94,7 +94,7 @@ const Login = () => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-800 disabled:cursor-not-allowed text-white font-semibold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm"
+              className="w-full bg-orange-600 hover:bg-orange-500 disabled:bg-orange-800 disabled:cursor-not-allowed text-white font-semibold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2 text-sm"
             >
               {loading ? (
                 <>
@@ -111,7 +111,7 @@ const Login = () => {
             Don't have an account?{' '}
             <Link
               to="/signup"
-              className="text-indigo-400 hover:text-indigo-300 font-medium transition-colors"
+              className="text-orange-400 hover:text-orange-300 font-medium transition-colors"
             >
               Create one
             </Link>

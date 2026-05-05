@@ -15,8 +15,8 @@ import api from '../services/api';
 
 const FeatureCard = ({ icon: Icon, title, description }) => (
   <div className="flex items-start gap-3 p-4 bg-slate-800/40 rounded-xl border border-slate-700/50">
-    <div className="w-8 h-8 bg-indigo-900/50 rounded-lg flex items-center justify-center shrink-0">
-      <Icon size={16} className="text-indigo-400" />
+    <div className="w-8 h-8 bg-orange-900/50 rounded-lg flex items-center justify-center shrink-0">
+      <Icon size={16} className="text-orange-400" />
     </div>
     <div>
       <p className="text-white text-sm font-medium">{title}</p>
@@ -68,7 +68,7 @@ const Dashboard = () => {
       <div className="mb-10">
         <h1 className="text-3xl font-bold text-white">
           Welcome back,{' '}
-          <span className="text-indigo-400">{user?.username}</span> 👋
+          <span className="text-orange-400">{user?.username}</span> 👋
         </h1>
         <p className="text-slate-400 mt-2">
           Create a room or join an existing one to start competing.
@@ -83,9 +83,9 @@ const Dashboard = () => {
       )}
 
       <div className="grid md:grid-cols-2 gap-6 mb-10">
-        <div className="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 hover:border-indigo-600/50 transition-colors">
-          <div className="w-12 h-12 bg-indigo-600/20 border border-indigo-600/30 rounded-xl flex items-center justify-center mb-5">
-            <Plus size={24} className="text-indigo-400" />
+        <div className="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 hover:border-orange-600/50 transition-colors">
+          <div className="w-12 h-12 bg-orange-600/20 border border-orange-600/30 rounded-xl flex items-center justify-center mb-5">
+            <Plus size={24} className="text-orange-400" />
           </div>
           <h2 className="text-xl font-bold text-white mb-2">Create Room</h2>
           <p className="text-slate-400 text-sm mb-6">
@@ -95,7 +95,7 @@ const Dashboard = () => {
           <button
             onClick={handleCreateRoom}
             disabled={createLoading}
-            className="w-full bg-indigo-600 hover:bg-indigo-500 disabled:bg-indigo-800 disabled:cursor-not-allowed text-white font-semibold py-2.5 rounded-xl transition-colors flex items-center justify-center gap-2"
+            className="w-full bg-orange-600 hover:bg-orange-500 disabled:bg-orange-800 disabled:cursor-not-allowed text-white font-semibold py-2.5 rounded-xl transition-colors flex items-center justify-center gap-2"
           >
             {createLoading ? (
               <>
@@ -111,9 +111,9 @@ const Dashboard = () => {
           </button>
         </div>
 
-        <div className="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 hover:border-indigo-600/50 transition-colors">
-          <div className="w-12 h-12 bg-violet-600/20 border border-violet-600/30 rounded-xl flex items-center justify-center mb-5">
-            <Users size={24} className="text-violet-400" />
+        <div className="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 hover:border-yellow-600/50 transition-colors">
+          <div className="w-12 h-12 bg-yellow-600/20 border border-yellow-600/30 rounded-xl flex items-center justify-center mb-5">
+            <Users size={24} className="text-yellow-400" />
           </div>
           <h2 className="text-xl font-bold text-white mb-2">Join Room</h2>
           <p className="text-slate-400 text-sm mb-6">
@@ -129,12 +129,12 @@ const Dashboard = () => {
               }
               placeholder="ROOM CODE"
               maxLength={6}
-              className="flex-1 bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-xl px-4 py-2.5 text-sm font-mono tracking-widest focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition"
+              className="flex-1 bg-slate-900/60 border border-slate-600 text-white placeholder-slate-500 rounded-xl px-4 py-2.5 text-sm font-mono tracking-widest focus:outline-none focus:ring-2 focus:ring-yellow-500 focus:border-transparent transition"
             />
             <button
               type="submit"
               disabled={joinLoading || roomCodeInput.length < 4}
-              className="bg-violet-600 hover:bg-violet-500 disabled:bg-violet-900 disabled:cursor-not-allowed text-white font-semibold px-5 py-2.5 rounded-xl transition-colors flex items-center gap-1.5 text-sm"
+              className="bg-yellow-600 hover:bg-yellow-500 disabled:bg-yellow-900 disabled:cursor-not-allowed text-white font-semibold px-5 py-2.5 rounded-xl transition-colors flex items-center gap-1.5 text-sm"
             >
               {joinLoading ? (
                 <Loader2 size={15} className="animate-spin" />

@@ -21,8 +21,8 @@ const CodeEditor = ({
       inherit: true,
       rules: [],
       colors: {
-        'editor.background': '#0f172a',
-        'editor.lineHighlightBackground': '#1e293b',
+        'editor.background': '#212121',
+        'editor.lineHighlightBackground': '#2a2a2a',
         'editorLineNumber.foreground': '#475569',
         'editorLineNumber.activeForeground': '#94a3b8',
       },
